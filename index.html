@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Ti 💚</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?fit=crop&w=1350&q=80') no-repeat center center/cover;
+      font-family: 'Te Amo', cursive;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .bubble::before {
+      content: '💚';
+      font-family: 'Te Amo', cursive;
+      position: absolute;
+      top: 15%;
+      left: 20%;
+      transform: rotate(-15deg);
+      font-size: 25vmin;
+    }
+
+    h1 {
+      color: white;
+      font-size: 3em;
+      text-align: center;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="bubble"></div>
+  <h1>Te Amo Katherin Hualpa 💚</h1>
+</body>
+</html>
